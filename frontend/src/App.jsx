@@ -1,4 +1,7 @@
 
+import TransactionHistory from "./pages/TransactionHistory";
+
+
 import {
   ShieldCheck,
   LayoutDashboard,
@@ -20,6 +23,18 @@ import "./App.css";
 function App() {
 
   const [activePage, setActivePage] = useState("dashboard");
+
+if (activePage === "history") {
+  return (
+    <div className="app-layout">
+      <main className="main-content">
+              <TransactionHistory
+          onBack={() => setActivePage("dashboard")}
+        />
+      </main>
+    </div>
+  );
+}
 
 if (activePage === "transaction") {
   return (
@@ -87,9 +102,20 @@ if (activePage === "transaction") {
           <a className="nav-item" href="#features">
             <ShieldCheck size={19} /> Security Services
           </a>
-          <a className="nav-item" href="#features">
-            <History size={19} /> Transaction History
-          </a>
+         <button
+  className="nav-item"
+  onClick={() => setActivePage("history")}
+  style={{
+    width: "100%",
+    border: "none",
+    background: "transparent",
+    cursor: "pointer",
+    textAlign: "left"
+  }}
+>
+  <History size={19} />
+  Transaction History
+</button>
           <a className="nav-item" href="#features">
             <FileWarning size={19} /> Report Fraud
           </a>

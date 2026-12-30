@@ -1,0 +1,262 @@
+
+.history-page {
+  max-width: 1200px;
+  margin: auto;
+  padding: 10px 0 30px;
+}
+
+.history-back {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: white;
+  border: 1px solid #dce5ed;
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: #24506e;
+  cursor: pointer;
+  font-size: 12px;
+  margin-bottom: 28px;
+}
+
+.history-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.history-heading-icon {
+  background: #e6f4fb;
+  color: #087eae;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+}
+
+.history-heading h1 {
+  font-size: 25px;
+  color: #172b45;
+  margin-bottom: 7px;
+}
+
+.history-heading p {
+  font-size: 12px;
+  color: #8390a0;
+}
+
+.history-summary {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.summary-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  padding: 22px;
+  border: 1px solid #e4eaf0;
+  border-radius: 12px;
+}
+
+.summary-icon {
+  padding: 13px;
+  border-radius: 10px;
+  display: flex;
+}
+
+.summary-icon.blue {
+  background: #e6f4fb;
+  color: #087eae;
+}
+
+.summary-icon.green {
+  background: #e5f6ed;
+  color: #16865b;
+}
+
+.summary-card p {
+  font-size: 11px;
+  color: #8390a0;
+  margin-bottom: 6px;
+}
+
+.summary-card h2 {
+  font-size: 22px;
+  color: #172b45;
+}
+
+.history-table-card {
+  background: white;
+  border: 1px solid #e4eaf0;
+  border-radius: 13px;
+  padding: 23px;
+}
+
+.history-table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.history-table-heading h2 {
+  font-size: 17px;
+  color: #172b45;
+}
+
+.history-table-heading p {
+  font-size: 11px;
+  color: #8390a0;
+  margin-top: 7px;
+}
+
+.refresh-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: #eaf5fa;
+  color: #087eae;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.refresh-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.history-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #dce5ed;
+  border-radius: 8px;
+  padding: 11px 13px;
+  margin-bottom: 20px;
+  color: #8190a0;
+}
+
+.history-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 12px;
+  color: #203b54;
+}
+
+.history-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.history-table th {
+  background: #f3f7fa;
+  color: #50667a;
+  font-size: 11px;
+  padding: 15px 12px;
+}
+
+.history-table td {
+  border-bottom: 1px solid #edf0f3;
+  padding: 16px 12px;
+  font-size: 11px;
+  color: #52677a;
+}
+
+.history-table tbody tr:hover {
+  background: #f8fbfd;
+}
+
+.recipient-cell {
+  font-weight: bold;
+  color: #087eae !important;
+}
+
+.amount-cell {
+  font-weight: bold;
+  color: #172b45 !important;
+}
+
+.new-badge,
+.existing-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+}
+
+.new-badge {
+  color: #a65d17;
+  background: #fff1e3;
+}
+
+.existing-badge {
+  color: #16865b;
+  background: #e5f6ed;
+}
+
+.history-status,
+.history-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 25px;
+  font-size: 12px;
+  color: #58748a;
+}
+
+.history-error {
+  background: #fff0ee;
+  color: #ad392e;
+  border-radius: 8px;
+}
+
+.empty-history {
+  text-align: center;
+  padding: 35px !important;
+  color: #8390a0 !important;
+}
+
+.history-footer {
+  border-top: 1px solid #edf0f3;
+  margin-top: 10px;
+  padding-top: 15px;
+  font-size: 11px;
+  color: #8390a0;
+}
+
+.history-disclaimer {
+  font-size: 11px;
+  color: #8390a0;
+  line-height: 1.6;
+  margin-top: 18px;
+}
+
+@media (max-width: 800px) {
+  .history-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .history-table-card {
+    padding: 15px;
+  }
+
+  .history-heading h1 {
+    font-size: 20px;
+  }
+}
